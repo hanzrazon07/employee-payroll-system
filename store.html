@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SE-RI'S CHOICE STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="side-brand">
+        <div class="brand-mark small">SC</div>
+        <b>SE-RI'S CHOICE<br>ENTERPRISE</b>
+      </div>
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="employee.html">Employee Registration</a>
+        <a href="employees.html">Employee Report</a>
+        <a href="payroll.html">Payroll</a>
+        <a href="payroll-list.html">Payroll Report</a>
+        <a class="active" href="store.html">POS</a>
+        <a href="sales.html">POS Sales Report</a>
+        <a href="account.html">User Account</a>
+        <a href="index.html">Logout</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">Point of Sale <span class="user-chip">Administrator</span></header>
+      <section class="page-content">
+        <h1 class="decor-title center">SE-RI'S CHOICE STORE</h1>
+        <div class="store-toolbar">
+          <button class="btn danger" id="storeSearch">SEARCH</button>
+          <select id="category">
+            <option>All Products</option>
+            <option>Candies</option>
+            <option>Kitchen</option>
+            <option>Lights</option>
+            <option>Local Bags</option>
+            <option>Shoes</option>
+          </select>
+        </div>
+        <div id="products" class="products"></div>
+        <div class="pos-bottom">
+          <div>
+            <h3>Order Details:</h3>
+            <label>Name of an Item:<input id="itemName" readonly></label>
+            <label>Quantity:<input id="quantity" type="number" min="1" value="1"></label>
+            <label>Price:<input id="price" readonly></label>
+            <label>Discount Amount:<input id="discountAmount" readonly></label>
+            <label>Discounted Amount:<input id="discountedAmount" readonly></label>
+            <label>Total Quantity:<input id="totalQuantity" readonly></label>
+            <label>Total Discount Given:<input id="totalDiscount" readonly></label>
+            <label>Total Discounted Amount:<input id="totalAmount" readonly></label>
+            <label>Cash Given:<input id="cashGiven" type="number"></label>
+            <label>Change:<input id="change" readonly></label>
+          </div>
+          <div>
+            <h3>Order Discount Options:</h3>
+            <div class="radio-line">
+              <label><input type="radio" name="discount" value=".20" checked> Senior Citizen</label>
+              <label><input type="radio" name="discount" value=".10"> With Disc. Card</label>
+              <label><input type="radio" name="discount" value=".15"> Employee Disc.</label>
+              <label><input type="radio" name="discount" value="0"> No Discount</label>
+            </div>
+            <div class="pos-actions">
+              <button class="btn primary" id="calculateChange">CALCULATE CHANGE</button>
+              <button class="btn danger" id="newSale">NEW</button>
+              <button class="btn yellow" id="saveSale">SAVE</button>
+              <button class="btn dark" id="updateSale">UPDATE</button>
+            </div>
+            <div class="calculator">
+              <button class="enter" id="enterCalc">ENTER</button>
+              <div class="keys" id="calcKeys"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
